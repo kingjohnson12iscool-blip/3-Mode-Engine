@@ -1,4 +1,0 @@
-The compiled AEGISX1.dll is NOT included: it could not be built where this
-package was made (no C# compiler, no KSP assemblies). Build it from /Source
-(see Source/BUILD.md) and put AEGISX1.dll in this folder. Without it the
-AEGIS-X1 part will fail to load (unknown PartModule AEGISModeController).
